@@ -1,5 +1,11 @@
 # 电商合规指南技能 (Ecommerce Compliance Guide)
 
+[中文](#中文说明) · [English](#english)
+
+---
+
+## 中文说明
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
@@ -168,3 +174,42 @@ MIT License
 ---
 
 **免责声明**：本技能提供的合规指南仅供参考，不构成正式法律意见。重大合规决策请咨询专业律师。
+
+---
+
+## English
+
+> **China E-commerce Compliance Guide Builder** — generates structured compliance playbooks for legal and compliance teams based on China's E-Commerce Law, Advertising Law, Consumer Rights Protection Law, PIPL, and live-commerce regulations.
+
+### Features
+
+- **Comprehensive legal coverage**: Covers 9 core Chinese e-commerce statutes and regulations (E-Commerce Law, Advertising Law, Consumer Rights Protection Law, Product Quality Law, Food Safety Law, PIPL, Online Trading Measures, Live-Streaming Marketing Measures, Internet Advertising Measures).
+- **Modular playbook**: Organized into **Goods & Services**, **Advertising & Marketing**, and **Consumer Rights Protection**.
+- **4-tier risk rating**: Red (illegal) / Yellow (high risk) / Orange (evidence required) / Blue (unclear wording).
+- **Actionable checklists**: Ready-to-use compliance checklists with specific statutory citations.
+- **Multi-platform support**: General marketplaces (Taobao/JD/PDD), social commerce (Xiaohongshu/WeChat), and live commerce (Douyin/Kuaishou).
+
+### Installation
+
+```bash
+# Option 1: via ClawHub
+openclaw skills install ecommerce-compliance-guide
+
+# Option 2: manual install
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/TimCheung-jx/ecommerce-compliance-guide.git
+```
+
+### Usage
+
+```bash
+/ecommerce-compliance-guide --build   # Build a new compliance guide
+/ecommerce-compliance-guide --review  # Review existing rules
+/ecommerce-compliance-guide --update  # Update an existing guide
+```
+
+### License & Disclaimer
+
+MIT License · Author: **[TimCheung-jx](https://github.com/TimCheung-jx)**
+
+**Disclaimer**: For informational reference only; does not constitute formal legal advice. Consult qualified legal counsel for major compliance decisions.
