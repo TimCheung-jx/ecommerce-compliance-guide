@@ -6,7 +6,7 @@
 
 ## 中文说明
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
 > 中国电子商务合规指南构建器。基于《电子商务法》《广告法》《消费者权益保护法》等法律法规，为电商企业法务/合规团队生成结构化合规指南。
